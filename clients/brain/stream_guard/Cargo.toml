@@ -1,0 +1,11 @@
+[package]
+name = "freefall-stream-guard"
+description = "Freefall streamed-line guard: each model line runs once, deltas dedup and reorder, divergence is detected, line for line with the Python brain's brain.stream_guard module"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+freefall-pycompat.workspace = true

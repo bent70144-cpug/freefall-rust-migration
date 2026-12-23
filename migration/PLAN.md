@@ -1,8 +1,12 @@
 # Freefall Rust Migration Plan
 
-Status: **PARTIAL — C0 complete, C1 in progress.** This plan tracks the evidence-driven
-migration of Freefall to Rust per `migration/PROMPT.md`. The ledger is
-`migration/ledger.csv` (795 rows, one per original file).
+Status: **PARTIAL — C0 complete, C1 in progress (5/795 rows complete).** This plan
+tracks the evidence-driven migration of Freefall to Rust per
+`migration/PROMPT.md`. The ledger is `migration/ledger.csv` (795 rows, one per
+original file). The three new-crate ports were produced by three dedicated
+agents working in parallel (each isolated to its own crate; the workspace
+members list was pre-registered centrally), then bookkept sequentially with
+recorded receipts.
 
 ## Revision and environment
 
@@ -49,7 +53,7 @@ files, so the v2 texts from the task message were installed verbatim
 | Checkpoint | Status | Evidence |
 | --- | --- | --- |
 | C0 · Baseline and scope | **PASS** | Inventory verified (795/795 hashes), guard self-tests 23/23 OK, guard check OK, baseline receipts below |
-| C1 · Protocol and shared behavior | **IN PROGRESS** | Baseline suites green; first leaf ports queued below |
+| C1 · Protocol and shared behavior | **IN PROGRESS** | Baseline suites green; 5/795 rows complete: typed_text, audio/vad, brain/stream_guard (new crates) + act/mapping, act/keys (existing Rust verified) — receipts below |
 | C2 · First Rust round trip | PENDING | needs Rust brain server process (later phase) |
 | C3 · Brain and command line | PENDING | |
 | C4 · Native clients | PENDING | |
@@ -116,20 +120,27 @@ Ordered queue for the next transactions (each gets a review under
 `migration/reviews/`, a Rust crate or verified existing Rust, tests with
 recorded receipts, and a ledger row):
 
-1. `src/freefall/typed_text.py` → new crate `clients/brain/typed_text`
-   (`freefall-typed-text`) — privacy scrubber, 183 LOC, 0 local imports,
-   oracle `tests/test_typed_text_not_stored.py`.
-2. `src/freefall/audio/vad.py` → new crate `clients/brain/vad`
-   (`freefall-vad`) — energy VAD state machine, 140 LOC, 0 imports, oracles
-   `tests/test_vad_empty_frame.py`, `tests/test_vad_noise_escape.py`.
-3. `src/freefall/brain/stream_guard.py` → new crate
-   `clients/brain/stream_guard` (`freefall-stream-guard`) — streamed-line
-   dedup/reorder guard, 127 LOC, oracle `tests/test_stream_repeats.py`.
-4. Reuse rows against existing Rust (action `port` with existing targets):
-   `act/mapping.py` → `clients/brain/lines/src/mapping.rs`,
-   `act/keys.py` → `clients/brain/lines/src/keys.rs`,
-   `open_links.py` → `clients/brain/lines/src/links.rs` — each verified by
-   the existing parity fixtures already run in the baseline.
+1. `src/freefall/typed_text.py` → **COMPLETE** — crate `clients/brain/typed_text`
+   (`freefall-typed-text`, 485-line port, 10 tests, receipt
+   `migration/evidence/20261223T201225197567Z.json`, review
+   `migration/reviews/src/freefall/typed_text.md`).
+2. `src/freefall/audio/vad.py` → **COMPLETE** — crate `clients/brain/vad`
+   (`freefall-vad`, 337-line port, 9 tests incl. real WAV fixtures and CPython
+   RNG parity, receipt `migration/evidence/20261223T201225500307Z.json`, review
+   `migration/reviews/src/freefall/audio/vad.md`).
+3. `src/freefall/brain/stream_guard.py` → **COMPLETE** — crate
+   `clients/brain/stream_guard` (`freefall-stream-guard`, 340-line port, 11
+   tests incl. frozen oracle tables from the live Python module, receipt
+   `migration/evidence/20261223T201225855035Z.json`, review
+   `migration/reviews/src/freefall/brain/stream_guard.md`).
+4. Reuse rows against existing Rust: `act/mapping.py` → **COMPLETE**
+   (receipt `migration/evidence/20261223T201407320780Z.json`),
+   `act/keys.py` → **COMPLETE** (receipt
+   `migration/evidence/20261223T201423664786Z.json`), both verified by the
+   lines parity fixtures. `open_links.py` and `tlds.py` **REMAIN OPEN**:
+   OBSERVED by inspection that `clients/brain/lines/src/links.rs` ports only
+   `link_error`; `instant_link` and the IANA TLD data have no Rust
+   counterpart yet, so those rows stay pending until ported.
 5. `console.py` (needs a Unicode-width strategy), `clock.py`,
    `audio/utterance.py`, `point/gestures.py`, `safety/killswitch.py`,
    `platforms.py`, `first_model.py`, `redact.py`, `decide/local.py`
