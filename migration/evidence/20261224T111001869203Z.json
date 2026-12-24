@@ -1,0 +1,22 @@
+{
+  "command": [
+    "cargo",
+    "test",
+    "--locked",
+    "--manifest-path",
+    "clients/Cargo.toml",
+    "-p",
+    "freefall-client-core",
+    "--test",
+    "spec"
+  ],
+  "exit_code": 0,
+  "snapshot": "4bc8e2b83d5bc94949cf6764fb08b9dc1f3827798126679bd3342bfd67fbe09d",
+  "source_unchanged": true,
+  "system": "Linux",
+  "machine": "x86_64",
+  "utc": "20261224T111001869203Z",
+  "tracked": {},
+  "log": "migration/evidence/20261224T111001869203Z.log",
+  "log_sha256": "c177aa882e34809458052f46396bf5a3716240f5e7d4bfbc4a6a77b3c8a7675c"
+}

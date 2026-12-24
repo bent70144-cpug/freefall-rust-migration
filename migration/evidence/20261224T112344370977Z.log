@@ -1,0 +1,24 @@
+   Compiling freefall-lines v0.3.1 (/home/z/my-project/freefall/clients/brain/lines)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.32s
+     Running unittests src/lib.rs (clients/target/debug/deps/freefall_lines-a7af5bc72d8ace96)
+
+running 1 test
+test mapping::tests::a_retina_secondary_display ... FAILED
+
+failures:
+
+---- mapping::tests::a_retina_secondary_display stdout ----
+
+thread 'mapping::tests::a_retina_secondary_display' (6057) panicked at brain/lines/src/mapping.rs:101:9:
+assertion `left == right` failed
+  left: (-1439.5, 0.5)
+ right: (-1438.5, 0.5)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    mapping::tests::a_retina_secondary_display
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 9 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `-p freefall-lines --lib`

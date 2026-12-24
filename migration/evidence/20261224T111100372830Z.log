@@ -1,0 +1,81 @@
+   Compiling freefall-lines v0.3.1 (/home/z/my-project/freefall/clients/brain/lines)
+   Compiling regex v1.13.2
+   Compiling freefall-gate v0.3.1 (/home/z/my-project/freefall/clients/brain/gate)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 4.76s
+     Running unittests src/lib.rs (clients/target/debug/deps/freefall_gate-7f1dfb3417830b5b)
+
+running 35 tests
+test agent::tests::continuations_join_across_every_line_break_and_crlf ... ok
+test agent::tests::every_line_break_starts_a_command_and_continues_with_a_backslash ... ok
+test agent::tests::quotes_case_folding_and_later_commands_read_as_in_python ... ok
+test agent::tests::agent_commands_match_python ... ok
+test deny::tests::a_command_spelled_in_escape_codes_asks ... ok
+test agent::tests::stays_fast_at_the_type_cap ... ok
+test deny::tests::a_command_word_ends_only_at_a_separator_or_before_a_path ... ok
+test deny::tests::a_fetch_piped_into_a_shell_at_any_path_is_denied ... ok
+test deny::tests::a_fetch_run_by_an_interpreter_or_another_shell_spelling_is_denied ... ok
+test deny::tests::a_nul_cuts_the_ansi_c_string_as_in_bash ... ok
+test deny::tests::ansi_c_escapes_are_decoded_for_the_check ... ok
+test deny::tests::a_decoy_quote_before_case_esac_or_dollar_paren_paren_hides_no_command ... ok
+test deny::tests::installer_one_liners_and_hidden_shell_spellings_are_denied ... ok
+test deny::tests::denies_what_the_python_docstring_names ... ok
+test deny::tests::long_whitespace_after_a_pipe_or_windows_shell_name_finishes_like_python ... ok
+test deny::tests::more_windows_spellings_are_denied_and_regex_anchors_are_not ... ok
+test deny::tests::powershell_and_cmd_spellings_are_denied ... ok
+test deny::tests::round_three_spellings_are_denied ... ok
+test deny::tests::start_after_at_assignment_cmd_keywords_and_marks_inside_a_word_is_denied ... ok
+test deny::tests::the_ansi_c_scanner_reads_strings_as_bash_does ... ok
+test deny::tests::the_legacy_reading_keeps_340s_case_esac_and_arithmetic ... ok
+test deny::tests::interpreter_and_windows_spellings_finish_at_the_cap ... ok
+test deny::tests::windows_deny_variants ... ok
+test deny::tests::windows_deny_variants_round_two ... ok
+test keys::tests::client_names_become_gate_names ... ok
+test rules::tests::ansi_c_strings_in_substitutions_never_run_unseen ... ok
+test rules::tests::changes_to_microsoft_defender_ask_on_windows_only ... ok
+test rules::tests::closes_reads_held_keys_and_typed_chords ... ok
+test rules::tests::combos_on_each_platform ... ok
+test rules::tests::confirmations_off_still_asks_before_closing ... ok
+test rules::tests::held_keys_make_chords_and_note_ran_tracks_them ... ok
+test rules::tests::quit_and_close_keys_always_ask ... ok
+test rules::tests::reported_held_names_are_gate_names ... ok
+test rules::tests::text_rules_join_continuations_and_gate_agent_commands ... ok
+test deny::tests::the_slowest_known_inputs_finish_like_python ... ok
+
+test result: ok. 35 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.14s
+
+     Running tests/backtracking.rs (clients/target/debug/deps/backtracking-f0ce500b059c6cf4)
+
+running 3 tests
+test every_deny_pattern_stays_linear_on_adversarial_repeats ... ignored, timing: make ci-rust and test-gate-parity run it with --release
+test the_growth_check_still_catches_a_quadratic_search ... ignored, timing: make ci-rust and test-gate-parity run it with --release
+test no_adversarial_repeat_reaches_the_backtrack_limit ... ok
+
+test result: ok. 1 passed; 0 failed; 2 ignored; 0 measured; 0 filtered out; finished in 56.16s
+
+     Running tests/parity.rs (clients/target/debug/deps/parity-a950981324084516)
+
+running 13 tests
+test close_cases_are_in_the_fixture ... ok
+test case_folding_matches_python_for_every_letter ... ok
+test deny_templates_match_python_on_every_swept_code_point has been running for over 60 seconds
+test deny_text_matches_python_on_every_text has been running for over 60 seconds
+test deny_text_matches_python_on_every_text ... ok
+test pending_entries_still_differ ... ok
+test probes_and_fuzz_match_python ... ok
+test prose_start_is_narrow ... ok
+test python_classes_and_patterns_are_the_fixture_ones ... ok
+test reported_held_names_match_python ... ok
+test reviewed_stricter_names_only_a_shell_name_followed_by_long_whitespace ... ok
+test rule_layer_matches_python_on_every_case ... ok
+test deny_templates_match_python_on_every_swept_code_point ... ok
+test the_deny_check_is_never_laxer_than_mains_reading ... ok
+test the_windows_check_is_never_laxer_than_mains_except_reviewed ... ok
+
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 117.74s
+
+   Doc-tests freefall_gate
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

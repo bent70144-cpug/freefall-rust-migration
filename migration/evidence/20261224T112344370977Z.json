@@ -1,0 +1,21 @@
+{
+  "command": [
+    "cargo",
+    "test",
+    "--manifest-path",
+    "clients/Cargo.toml",
+    "-p",
+    "freefall-lines",
+    "--lib",
+    "a_retina_secondary_display"
+  ],
+  "exit_code": 101,
+  "snapshot": "7a52e56ee6fa8c2ba8834de8bea6db9d5d2122844b18dce01ea6b38310c9421f",
+  "source_unchanged": true,
+  "system": "Linux",
+  "machine": "x86_64",
+  "utc": "20261224T112344370977Z",
+  "tracked": {},
+  "log": "migration/evidence/20261224T112344370977Z.log",
+  "log_sha256": "64ecf756ca75a18b37eb0aaccb0fcf724f0d1d29bd738924be3cd533389500e3"
+}

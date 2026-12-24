@@ -1,0 +1,40 @@
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling typenum v1.20.1
+   Compiling cpufeatures v0.3.2
+   Compiling syn v3.0.10
+   Compiling hybrid-array v0.4.16
+   Compiling cfg-if v1.0.5
+   Compiling libc v0.2.191
+   Compiling getrandom v0.4.4
+   Compiling rand_core v0.10.1
+   Compiling crypto-common v0.2.2
+   Compiling block-buffer v0.12.2
+   Compiling thiserror v2.0.21
+   Compiling const-oid v0.10.3
+   Compiling httparse v1.10.1
+   Compiling digest v0.11.3
+   Compiling thiserror-impl v2.0.21
+   Compiling serde_derive v1.0.230
+   Compiling chacha20 v0.10.2
+   Compiling bytes v1.12.2
+   Compiling http v1.6.0
+   Compiling serde v1.0.230
+   Compiling rand v0.10.5
+   Compiling sha1 v0.11.0
+   Compiling data-encoding v2.11.1
+   Compiling log v0.4.35
+   Compiling freefall-protocol v0.3.1 (/home/z/my-project/freefall/clients/protocol)
+   Compiling tungstenite v0.30.0
+   Compiling freefall-client-core v0.3.1 (/home/z/my-project/freefall/clients/core)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 11.98s
+     Running tests/spec.rs (clients/target/debug/deps/spec-7dcff486bbc7fdb1)
+
+running 4 tests
+test dialog_elements_match_the_shared_fixture ... ok
+test client_payloads_fit_the_spec ... ok
+test every_brain_example_parses ... ok
+test same_events_media_header_and_modes ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

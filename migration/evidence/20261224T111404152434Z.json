@@ -1,0 +1,23 @@
+{
+  "command": [
+    "cargo",
+    "test",
+    "--locked",
+    "--release",
+    "--manifest-path",
+    "clients/Cargo.toml",
+    "-p",
+    "freefall-gate",
+    "--test",
+    "backtracking"
+  ],
+  "exit_code": 0,
+  "snapshot": "4bc8e2b83d5bc94949cf6764fb08b9dc1f3827798126679bd3342bfd67fbe09d",
+  "source_unchanged": true,
+  "system": "Linux",
+  "machine": "x86_64",
+  "utc": "20261224T111404152434Z",
+  "tracked": {},
+  "log": "migration/evidence/20261224T111404152434Z.log",
+  "log_sha256": "a7691658287a74bbb1e20ff6a745fd01a4bdbb5bd8e3a51133082c32e182c221"
+}

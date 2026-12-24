@@ -1,0 +1,24 @@
+   Compiling proc-macro2 v1.0.107
+   Compiling unicode-ident v1.0.27
+   Compiling quote v1.0.47
+   Compiling serde_core v1.0.230
+   Compiling zmij v1.0.23
+   Compiling syn v3.0.10
+   Compiling serde_json v1.0.157
+   Compiling serde v1.0.230
+   Compiling itoa v1.0.19
+   Compiling serde_derive v1.0.230
+   Compiling memchr v2.8.4
+   Compiling freefall-protocol v0.3.1 (/home/z/my-project/freefall/clients/protocol)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 8.13s
+     Running tests/spec.rs (clients/target/debug/deps/spec-8a26c7e4dd50da76)
+
+running 5 tests
+test brain_payloads_round_trip_with_every_field ... ok
+test client_payloads_round_trip_with_every_field ... ok
+test frames_parse_and_encode ... ok
+test unknown_fields_and_wrong_directions_are_refused ... ok
+test every_client_example_decodes_for_each_of_its_events ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

@@ -1,0 +1,21 @@
+{
+  "command": [
+    ".venv/bin/python",
+    "-m",
+    "pytest",
+    "-p",
+    "no:cacheprovider",
+    "tests/test_act.py::test_retina_mapping_to_points",
+    "tests/test_act.py::test_secondary_display_with_negative_origin",
+    "tests/test_act.py::test_mapping_from_frame"
+  ],
+  "exit_code": 0,
+  "snapshot": "4bc8e2b83d5bc94949cf6764fb08b9dc1f3827798126679bd3342bfd67fbe09d",
+  "source_unchanged": true,
+  "system": "Linux",
+  "machine": "x86_64",
+  "utc": "20261224T112414099167Z",
+  "tracked": {},
+  "log": "migration/evidence/20261224T112414099167Z.log",
+  "log_sha256": "77d92cd56cd64a1a5b65adac4e344cc7fd9699faace17014c0a319c92f46082d"
+}

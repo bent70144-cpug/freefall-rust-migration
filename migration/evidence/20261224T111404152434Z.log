@@ -1,0 +1,32 @@
+   Compiling memchr v2.8.4
+   Compiling serde_core v1.0.230
+   Compiling proc-macro2 v1.0.107
+   Compiling regex-syntax v0.8.12
+   Compiling aho-corasick v1.1.5
+   Compiling regex-automata v0.4.19
+   Compiling quote v1.0.47
+   Compiling bit-vec v0.8.0
+   Compiling zmij v1.0.23
+   Compiling unicode-ident v1.0.27
+   Compiling bit-set v0.8.0
+   Compiling serde_json v1.0.157
+   Compiling fancy-regex v0.20.2
+   Compiling itoa v1.0.19
+   Compiling syn v3.0.10
+   Compiling freefall-pycompat v0.3.1 (/home/z/my-project/freefall/clients/brain/pycompat)
+   Compiling serde v1.0.230
+   Compiling freefall-lines v0.3.1 (/home/z/my-project/freefall/clients/brain/lines)
+   Compiling serde_derive v1.0.230
+   Compiling regex v1.13.2
+   Compiling freefall-gate v0.3.1 (/home/z/my-project/freefall/clients/brain/gate)
+    Finished `release` profile [optimized] target(s) in 37.96s
+     Running tests/backtracking.rs (clients/target/release/deps/backtracking-d69806a3110d396e)
+
+running 3 tests
+test no_adversarial_repeat_reaches_the_backtrack_limit ... ok
+test the_growth_check_still_catches_a_quadratic_search ... ok
+test every_deny_pattern_stays_linear_on_adversarial_repeats has been running for over 60 seconds
+test every_deny_pattern_stays_linear_on_adversarial_repeats ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 377.56s
+
