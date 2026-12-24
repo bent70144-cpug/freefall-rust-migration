@@ -131,16 +131,35 @@ justified per row review.
 | C5 cutover | NOT RUN | |
 | C6 release candidate | NOT RUN | |
 
-## Completed rows so far
+## Completed rows so far (5/798)
+
+Session 1 (2026-12-23, merged from `bent70144-cpug/freefall-rust-migration`
+`598fe76`, re-verified under this session's guard after the merge):
+
+- `src/freefall/typed_text.py` — port to `clients/brain/typed_text` (10 tests) — review `migration/reviews/src/freefall/typed_text.md`.
+- `src/freefall/audio/vad.py` — port to `clients/brain/vad` (9 tests, WAV fixtures, CPython RNG parity) — review `migration/reviews/src/freefall/audio/vad.md`.
+- `src/freefall/brain/stream_guard.py` — port to `clients/brain/stream_guard` (11 tests, frozen oracle tables) — review `migration/reviews/src/freefall/brain/stream_guard.md`.
+- `src/freefall/act/keys.py` — port verified against existing `clients/brain/lines/src/keys.rs` + `tests/act_parity.rs` — review `migration/reviews/src/freefall/act/keys.md`.
+
+Session 2 (2026-12-24, this checkout at `88520b2`):
 
 - `src/freefall/act/mapping.py` — port (Rust already present, verified this
   session): review `migration/reviews/src_freefall_act_mapping.md`; receipts
-  `20261224T112353967380Z.json` (cargo, tracks mapping.rs), 
+  `20261224T112353967380Z.json` (cargo, tracks mapping.rs),
   `20261224T112414099167Z.json` (Python oracle, 3 passed); differential run
   12/12 value-identical; mutation check failed-then-passed.
 
+Open rows carried from session 1: `src/freefall/open_links.py` (only
+`link_error` is ported in `links.rs`; `instant_link` and the TLD list are not)
+and `src/freefall/tlds.py`. Both stay `pending` until ported.
+
 ## Deviations and environment notes
 
+- Merge reconciliation (2026-12-24): session 1's commits (kit + 4 completed rows
+  with new Rust crates) were merged into this session's checkout at `88520b2`;
+  ledger = session 2's 798-row baseline + session 1's four grafted dispositions;
+  both mapping reviews kept; grafted receipts re-validated under this session's
+  guard before the merge commit.
 - Kit reconciliation (reported): the uploaded `guard.py` predated the uploaded
   `test_guard.py` and `PROMPT.md` (which document `--track`, scoped receipts,
   `test_names`/`receipts` ledger fields, one-`in_progress`, zero-test

@@ -1,0 +1,24 @@
+{
+  "command": [
+    "cargo",
+    "test",
+    "--manifest-path",
+    "clients/Cargo.toml",
+    "-p",
+    "freefall-lines",
+    "--locked"
+  ],
+  "exit_code": 0,
+  "snapshot": "e4f37dbd16a036eec373d987db449e4f7e8be10d4dcb23754bb2aa5ac0aaeab3",
+  "source_unchanged": true,
+  "system": "Linux",
+  "machine": "x86_64",
+  "utc": "20261223T201423664786Z",
+  "log": "migration/evidence/20261223T201423664786Z.log",
+  "log_sha256": "362e1126244a97f35d321df5d62004dd32d3967aa161a159139eb7958ad183b7",
+  "tracked": {
+    "clients/brain/lines/src/keys.rs": "89324a2679d9e0b89caa8a34707e1b84d3e296614b0e731efc6516816658e836",
+    "clients/brain/lines/tests/act_parity.rs": "4c4558c41c9b04ccbf45bf8013243b8e8ef0a8a0fb8a6996fa7b87535198342a",
+    "clients/brain/lines/tests/parity.rs": "fca3b573724eb71e87012089e99cbbe5976c2cba2f350f4324ada78eb77ec013"
+  }
+}

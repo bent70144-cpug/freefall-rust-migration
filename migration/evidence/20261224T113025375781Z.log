@@ -1,0 +1,31 @@
+   Compiling serde_json v1.0.157
+   Compiling freefall-typed-text v0.3.1 (/home/z/my-project/freefall/clients/brain/typed_text)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.54s
+     Running unittests src/lib.rs (clients/target/debug/deps/freefall_typed_text-d756e695280ff9a2)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/typed_text.rs (clients/target/debug/deps/typed_text-2831625f2abe564a)
+
+running 10 tests
+test global_instance_shares_remembered_values_like_the_python_module ... ok
+test multiline_type_lines_are_scrubbed_on_every_line ... ok
+test luhn_card_number_detected_as_card ... ok
+test remembered_value_scrubbed_wherever_it_appears ... ok
+test scrub_obj_keeps_values_of_kept_keys ... ok
+test scrubbed_console_passes_text_on_without_values ... ok
+test type_lines_keep_only_length_and_kind ... ok
+test typed_values_scrubbed_with_kind_and_length ... ok
+test unquoted_type_lines_are_scrubbed_where_a_command_stands ... ok
+test remember_drops_oldest_value_beyond_512 ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+   Doc-tests freefall_typed_text
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

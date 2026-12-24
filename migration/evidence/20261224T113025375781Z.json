@@ -1,0 +1,22 @@
+{
+  "command": [
+    "cargo",
+    "test",
+    "--manifest-path",
+    "clients/Cargo.toml",
+    "-p",
+    "freefall-typed-text"
+  ],
+  "exit_code": 0,
+  "snapshot": "INVALID: build inputs changed while command ran",
+  "source_unchanged": false,
+  "system": "Linux",
+  "machine": "x86_64",
+  "utc": "20261224T113025375781Z",
+  "tracked": {
+    "clients/brain/typed_text/src/lib.rs": "43fa7042143dc1dbbadddbc7d8fe7c26c45879f36f98b13973bda9489fdad920",
+    "clients/brain/typed_text/tests/typed_text.rs": "41db3da4f3881778ba77b8039d941d26f74faa1ae436f6db359e24877e7ad32e"
+  },
+  "log": "migration/evidence/20261224T113025375781Z.log",
+  "log_sha256": "abdc5012251060b7282ef4b747e08a810d6d86b52cd7c820117679da1d4f8d89"
+}

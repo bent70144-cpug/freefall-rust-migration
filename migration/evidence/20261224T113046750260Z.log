@@ -1,0 +1,48 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.03s
+     Running unittests src/lib.rs (clients/target/debug/deps/freefall_lines-a7af5bc72d8ace96)
+
+running 10 tests
+test elements::tests::duplicate_numbers_are_refused_even_when_the_first_is_offscreen ... ok
+test elements::tests::a_table_drops_offscreen_elements_and_format_characters ... ok
+test elements::tests::malformed_tables_are_refused ... ok
+test elements::tests::roles_lower_like_python ... ok
+test keys::tests::names_aliases_and_combos ... ok
+test links::tests::a_port_longer_than_pythons_int_digit_limit_is_invalid ... ok
+test links::tests::unquote_decodes_ascii_runs_and_replaces_bad_utf8 ... ok
+test mapping::tests::a_retina_secondary_display ... ok
+test mapping::tests::round1_is_pythons_round ... ok
+test links::tests::schemes_hosts_and_mailto_fields ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/act_parity.rs (clients/target/debug/deps/act_parity-2cc6cc03eab41a7e)
+
+running 7 tests
+test draw_budgets_match_python ... ok
+test element_stores_match_python ... ok
+test event_plans_match_python ... ok
+test element_tables_match_python ... ok
+test key_codes_and_flags_match_python ... ok
+test mappings_match_python ... ok
+test text_cleaning_and_roles_match_python_on_every_swept_code_point ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.88s
+
+     Running tests/parity.rs (clients/target/debug/deps/parity-0d33046bbd6a9f33)
+
+running 6 tests
+test every_streamed_session_parses_like_python ... ok
+test every_line_parses_like_python ... ok
+test key_names_match_python ... ok
+test secret_asking_and_links_match_python ... ok
+test tables_come_from_the_fixture_python ... ok
+test line_templates_match_python_on_every_swept_code_point ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 14.29s
+
+   Doc-tests freefall_lines
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

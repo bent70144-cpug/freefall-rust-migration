@@ -1,0 +1,22 @@
+{
+  "command": [
+    "cargo",
+    "test",
+    "--manifest-path",
+    "clients/Cargo.toml",
+    "-p",
+    "freefall-vad"
+  ],
+  "exit_code": 0,
+  "snapshot": "0648b7d0bb89dbdd669f92f32a146c0abcfa3836aa2a879f85592d155902afb8",
+  "source_unchanged": true,
+  "system": "Linux",
+  "machine": "x86_64",
+  "utc": "20261224T113027179447Z",
+  "tracked": {
+    "clients/brain/vad/src/lib.rs": "c019a7d50f799655fe77fdf10ed672d71e56aa70678fbbd716417167b5fe49b6",
+    "clients/brain/vad/tests/vad.rs": "c17033ee3b0fd655352692b04d3e9ead08e208a82a24ebc97fb6dd720e8d2b4a"
+  },
+  "log": "migration/evidence/20261224T113027179447Z.log",
+  "log_sha256": "6c819fbb2d7312a654a3d575e93c798a7c63f1b5fce0ecef210678511a344830"
+}

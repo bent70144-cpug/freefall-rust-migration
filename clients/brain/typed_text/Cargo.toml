@@ -1,0 +1,13 @@
+[package]
+name = "freefall-typed-text"
+description = "Freefall typed-text privacy: remembered typed values never reach logs, files or telemetry, line for line with the Python brain's typed_text module"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+freefall-pycompat.workspace = true
+# scrub_obj's nested values are the JSON values telemetry writes.
+serde_json.workspace = true

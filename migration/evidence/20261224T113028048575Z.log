@@ -1,0 +1,31 @@
+   Compiling freefall-stream-guard v0.3.1 (/home/z/my-project/freefall/clients/brain/stream_guard)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.63s
+     Running unittests src/lib.rs (clients/target/debug/deps/freefall_stream_guard-02c6d9a3eeed4e18)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/stream_guard.rs (clients/target/debug/deps/stream_guard-c6aec154dcac6644)
+
+running 11 tests
+test a_diverged_guard_passes_nothing_on ... ok
+test a_chunk_with_a_negative_offset_is_not_trusted ... ok
+test a_gap_that_never_fills_holds_back_what_follows ... ok
+test a_restart_with_other_lines_is_not_trusted ... ok
+test late_chunks_from_a_replaced_attempt_are_dropped ... ok
+test pending_chunks_are_bounded ... ok
+test plain_text_passes_through_including_intended_repeats ... ok
+test the_same_offset_with_other_text_is_not_trusted ... ok
+test a_reply_started_over_runs_only_what_is_new ... ok
+test unreliable_delivery_comes_out_once_and_in_order ... ok
+test unreliable_streams_match_the_python_oracle ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+   Doc-tests freefall_stream_guard
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

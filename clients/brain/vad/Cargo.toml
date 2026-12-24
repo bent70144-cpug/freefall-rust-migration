@@ -1,0 +1,8 @@
+[package]
+name = "freefall-vad"
+description = "Freefall energy voice-activity detection: adaptive noise floor, hangover and noise escape, line for line with the Python brain's audio.vad module"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true

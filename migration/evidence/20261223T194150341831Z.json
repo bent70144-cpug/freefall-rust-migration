@@ -1,0 +1,22 @@
+{
+  "command": [
+    "cargo",
+    "test",
+    "--locked",
+    "--manifest-path",
+    "clients/Cargo.toml",
+    "-p",
+    "freefall-pycompat",
+    "-p",
+    "freefall-lines"
+  ],
+  "exit_code": 0,
+  "snapshot": "9aa90d91a980e96b1ea95ed2e5109600f9017270ffb491d48b327e128df56ac6",
+  "source_unchanged": true,
+  "system": "Linux",
+  "machine": "x86_64",
+  "utc": "20261223T194150341831Z",
+  "log": "migration/evidence/20261223T194150341831Z.log",
+  "log_sha256": "f2973e982e318a028d8279dc72cc65c797ec98715e86c2027cdcbf739834e746",
+  "tracked": {}
+}

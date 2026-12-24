@@ -1,0 +1,22 @@
+{
+  "command": [
+    "cargo",
+    "test",
+    "--manifest-path",
+    "clients/Cargo.toml",
+    "-p",
+    "freefall-typed-text"
+  ],
+  "exit_code": 0,
+  "snapshot": "0648b7d0bb89dbdd669f92f32a146c0abcfa3836aa2a879f85592d155902afb8",
+  "source_unchanged": true,
+  "system": "Linux",
+  "machine": "x86_64",
+  "utc": "20261224T113041551574Z",
+  "tracked": {
+    "clients/brain/typed_text/src/lib.rs": "43fa7042143dc1dbbadddbc7d8fe7c26c45879f36f98b13973bda9489fdad920",
+    "clients/brain/typed_text/tests/typed_text.rs": "41db3da4f3881778ba77b8039d941d26f74faa1ae436f6db359e24877e7ad32e"
+  },
+  "log": "migration/evidence/20261224T113041551574Z.log",
+  "log_sha256": "03080293f1fcd9010af1d4895ac2544ed0eaaab2f3bb7bc2f25af15a58c3b676"
+}

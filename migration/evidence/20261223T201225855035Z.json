@@ -1,0 +1,23 @@
+{
+  "command": [
+    "cargo",
+    "test",
+    "--manifest-path",
+    "clients/Cargo.toml",
+    "-p",
+    "freefall-stream-guard",
+    "--locked"
+  ],
+  "exit_code": 0,
+  "snapshot": "e4f37dbd16a036eec373d987db449e4f7e8be10d4dcb23754bb2aa5ac0aaeab3",
+  "source_unchanged": true,
+  "system": "Linux",
+  "machine": "x86_64",
+  "utc": "20261223T201225855035Z",
+  "log": "migration/evidence/20261223T201225855035Z.log",
+  "log_sha256": "6cdd6d2d97d71066bc1db97c024424406cf0309527b00c7beb3f3975f3ae307d",
+  "tracked": {
+    "clients/brain/stream_guard/src/lib.rs": "7238e743f661f0bdd017bb376fa82b8a91263dfeedc7cb1d0a1605956b9cbb4a",
+    "clients/brain/stream_guard/tests/stream_guard.rs": "bb50a4d59809b199698552ad0acbad8d09cdfa6bd78e846659723a2b5f6b0cf9"
+  }
+}
